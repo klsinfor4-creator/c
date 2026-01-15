@@ -1,0 +1,7 @@
+{
+  "name": "Hotel Beachpark E-Commerce",
+  "description": "A luxury beach hotel booking platform with room listing, filtering, detail views, and a full reservation system featuring a coastal aesthetic.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
